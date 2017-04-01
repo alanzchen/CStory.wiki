@@ -1,7 +1,5 @@
 # CStory Developing Reference
 
-## Classes
-
 The information about each class we defined. (variables, functions, relationships)
 
 ### Class: Story
@@ -30,8 +28,6 @@ public:
 2. Store the status of each variables of this session.
 3. once a reply was received, the session should handle it and generate messages.
 
-#### Variables:
-
 ```c++
 class session {
 private:
@@ -51,8 +47,6 @@ public:
 
 1. Used to store the messages created by sessions and ready to be sent to users
 2. Will be put in a prior queue by session
-
-#### Methods: 
 
 ````c++
 class message {
