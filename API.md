@@ -1,5 +1,6 @@
 # Initialization
 
+## Request
 To get started, you need to request for a session. Suppose the server is running on the local machine at port `8080`, and you want to start a session with the story id `silent_night`:
 
 ```shell
@@ -44,3 +45,18 @@ def send_request():
     except requests.exceptions.RequestException:
         print('HTTP Request failed')
 ```
+
+## Sample Response
+
+A valid response from the server will be in JSON.
+
+```json
+{
+  "scenario": "start",
+  "session_id": "1493989706",
+  "status": {},
+  "story_id": "silent_night"
+}
+```
+
+You should write the ```session_id``` somewhere when you will be dealing with several sessions on a single callback address.
