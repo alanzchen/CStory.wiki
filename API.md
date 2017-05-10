@@ -3,12 +3,15 @@
 ## Request
 To get started, you need to request for a session. Suppose the server is running on the local machine at port `8080`, and you want to start a session with the story id `silent_night`:
 
+For example, 
+
 ```shell
 ## Initiate Session
 curl -X "POST" "http://127.0.0.1:8080/start" \
      -H "Content-Type: application/json; charset=utf-8" \
      -d $'{
-  "callback": "sample_callback_address",
+  "callback": "requestb.in",
+  "endpoint": "/xllgnoxl",
   "story_id": "silent_night"
 }'
 ```
@@ -34,7 +37,8 @@ def send_request():
                 "Content-Type": "application/json; charset=utf-8",
             },
             data=json.dumps({
-                "callback": "sample_callback_address",
+                "callback": "requestb.in",
+                "endpoint": "/xllgnoxl",
                 "story_id": "silent_night"
             })
         )
